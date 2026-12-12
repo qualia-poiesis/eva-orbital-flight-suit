@@ -1,0 +1,16 @@
+@prefix poiesis: <https://qualia.poiesis.org/ontology#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix ocs: <https://webizen.au/ontology/ocs#> .
+
+<https://qualia.poiesis.org/entities/eva-orbital-flight-suit> a poiesis:MadeWorldArtefact ;
+    dct:title "Articulated Orbital EVA Pressure Garment & Life-Support Suit" ;
+    ocs:epistemicClass "Empirical" ;
+    poiesis:hasPlantingSocket <https://qualia.poiesis.org/entities/eva-orbital-flight-suit#socket-planting-aref> ;
+    poiesis:hasStockingSocket <https://qualia.poiesis.org/entities/eva-orbital-flight-suit#socket-stocking-aref> ;
+    poiesis:hasSocket <https://qualia.poiesis.org/entities/eva-orbital-flight-suit#socket_entry_or_mount> ;
+    poiesis:hasSocket <https://qualia.poiesis.org/entities/eva-orbital-flight-suit#socket_provenance_plaque> ;
+    poiesis:curbMassKg "124.5"^^xsd:decimal ;
+    poiesis:groundContact "plinth_or_tyre_y_0" ;
+    poiesis:epochFrom 2013 ;
+    poiesis:epochTo 2026 .
