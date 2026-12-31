@@ -1,9 +1,18 @@
-@prefix poiesis: <https://qualia.poiesis.org/ontology#> .
+@prefix qualia: <https://ns.civics.au/qualiadb/ontology#> .
+@prefix poiesis: <https://ns.civics.au/poiesis/ontology#> .
 @prefix dct: <http://purl.org/dc/terms/> .
-@prefix ocs: <https://webizen.au/ontology/ocs#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
-<https://qualia.poiesis.org/entities/eva-orbital-flight-suit> a poiesis:MadeWorldArtefact ;
-    dct:title "Articulated Orbital EVA Pressure Garment & Life-Support Suit" ;
-    ocs:epistemicClass "Empirical" ;
-    poiesis:hasPlantingSocket <https://qualia.poiesis.org/entities/eva-orbital-flight-suit#socket-planting-aref> ;
-    poiesis:hasStockingSocket <https://qualia.poiesis.org/entities/eva-orbital-flight-suit#socket-stocking-aref> .
+<https://ns.civics.au/entities/eva-orbital-flight-suit> a poiesis:EngineeredArtefactTwin ;
+    dct:title "Articulated EVA Orbital Flight Suit" ;
+    dct:creator "Timothy Charles Holborn" ;
+    dct:license <https://creativecommons.org/licenses/by-nc-nd/4.0/> ;
+    qualia:assetClass "eva_suit" ;
+    qualia:humanReviewStatus "PENDING_HUMAN_REVIEW" ;
+    qualia:stratumL0 "weighted_boot_datum_plane_m64" ;
+    qualia:stratumL1 "skl2_pressurized_bipedal_limb_joint_tree" ;
+    qualia:stratumL2 "bladder_pressure_and_joint_torque_dynamics" ;
+    qualia:stratumL3 "orthofabric_mli_polycarbonate_gold_visor" ;
+    qualia:stratumL4 "plss_o2_co2_scrubber_and_liquid_cooling_loop" ;
+    qualia:stratumL5 "helmet_comms_tool_tether_and_airlock_sockets" ;
+    qualia:stratumL6QuantumPhysics "gold_visor_solar_reflectance_and_suit_emf" .

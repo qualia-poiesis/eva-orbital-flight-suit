@@ -3,7 +3,7 @@
   "name": "eva-orbital-flight-suit",
   "domain": "made_world",
   "work_packet": "SPACE-EVA-V2",
-  "entity_iri": "https://qualia.poiesis.org/entities/eva-orbital-flight-suit",
+  "entity_iri": "https://ns.civics.au/entities/eva-orbital-flight-suit",
   "entry_source": "source/eva-orbital-flight-suit.vibe",
   "actuation_source": "source/actuation.vibe",
   "manifest": "manifest.q42.yaml",

@@ -8,7 +8,7 @@
     ],
     "bounds_min": [
       -0.4466187357902527,
-      9.999999747378752e-6,
+      9.999999747378752e-06,
       -0.4899500012397766
     ],
     "camera_aspect": 1.0,
@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 40320,
-    "path": "\\\\?\\C:\\github\\poiesis\\eva-orbital-flight-suit\\dist\\eva-orbital-flight-suit.10d",
+    "path": "\\/?/<workspace>/poiesis/eva-orbital-flight-suit/dist/eva-orbital-flight-suit.10d",
     "sha256": "2f89aaba51b83c44dbddb78d6aaf1d57b511f5274cf50db8c86d67d9c4c05922"
   },
   "textures": {

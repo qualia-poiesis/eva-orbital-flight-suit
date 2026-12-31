@@ -1,38 +1,76 @@
-schema: "yaml-ld-q42/v2"
-"@id": "https://qualia.poiesis.org/entities/eva-orbital-flight-suit"
-"@type": "HypermediaAssetManifest"
-name: "eva-orbital-flight-suit"
-slug: "eva-orbital-flight-suit"
-title: "Articulated Orbital EVA Pressure Garment & Life-Support Suit"
-domain: "made_world"
+'@context':
+  '@vocab': https://ns.civics.au/qualiadb/core#
+  qualia: https://ns.civics.au/qualiadb/ontology#
+  poiesis: https://ns.civics.au/poiesis/ontology#
+  dcterms: http://purl.org/dc/terms/
+schema: yaml-ld-q42/v2
+'@id': https://ns.civics.au/entities/eva-orbital-flight-suit
+'@type': poiesis:EngineeredArtefactTwin
+name: eva-orbital-flight-suit
+slug: eva-orbital-flight-suit
+title: Articulated EVA Orbital Flight Suit
+domain: made_world
+asset_class: eva_suit
 fiction: false
 export_ai_tools: true
-dcterms:title: "Articulated Orbital EVA Pressure Garment & Life-Support Suit"
-dcterms:creator: "Timothy Charles Holborn"
-dcterms:license: "CC-BY-NC-ND-4.0"
+dcterms:title: Articulated EVA Orbital Flight Suit
+dcterms:creator: Timothy Charles Holborn
+dcterms:license: CC-BY-NC-ND-4.0
 human_rights_governance:
-  agreement_basis: "Permissive Commons and UDHR Article 27(2) / ICESCR Article 15(1)(c)"
+  agreement_basis: Permissive Commons and UDHR Article 27(2) / ICESCR Article 15(1)(c)
   moral_rights_protected: true
+multi_scale_layers:
+- L0Continuum
+- L1RigidArticulatedPgaXpbd
+- L2SoftBodyFluid
+- L3MolecularChemical
+- L4CellularBiological
+- L5EcologicalGeomorphic
+- L6QuantumPhysics
 computational_strata:
-  L0: "continuum_contact_ground_or_plinth_m64"
-  L1: "skl2_articulated_joint_tree"
-  L2: "soft_tissue_or_mechanism_mrp1"
-  L3: "material_chemistry_bsdf"
-  L4: "cellular_or_service_hygiene_layer"
-  L5: "ecological_or_civic_socket_graph"
-  L6_QuantumPhysics: "principled_bsdf_photonic_pbr_and_emf_coupling"
+  L0: weighted_boot_datum_plane_m64
+  L1: skl2_pressurized_bipedal_limb_joint_tree
+  L2: bladder_pressure_and_joint_torque_dynamics
+  L3: orthofabric_mli_polycarbonate_gold_visor
+  L4: plss_o2_co2_scrubber_and_liquid_cooling_loop
+  L5: helmet_comms_tool_tether_and_airlock_sockets
+  L6_QuantumPhysics: gold_visor_solar_reflectance_and_suit_emf
 artifacts:
-  hmc: "dist/eva-orbital-flight-suit.hmc"
-  primary_10d: "dist/eva-orbital-flight-suit-pbr.10d"
-  gtop_q42: "dist/eva-orbital-flight-suit-gtop.q42"
-  lore_q42: "dist/artefact.q42"
+  hmc: dist/eva-orbital-flight-suit.hmc
+  primary_10d: dist/eva-orbital-flight-suit-pbr.10d
+  lods:
+  - dist/lods/lod0.10d
+  - dist/lods/lod1.10d
+  - dist/lods/lod2.10d
+  derivatives:
+  - dist/derivatives/eva-orbital-flight-suit-film-h5.10d
+  - dist/derivatives/eva-orbital-flight-suit-game-h4-slim.10d
+  - dist/derivatives/eva-orbital-flight-suit-cartoon.10d
+  gtop_q42: dist/eva-orbital-flight-suit-gtop.q42
+  index_q42: dist/index.q42
+  artefact_q42: dist/artefact.q42
+  custodianship_q42: dist/custodianship.q42
+  actuation_vibe: source/actuation.vibe
+  actuation_vbc: dist/actuation.vbc
 odrl_policy:
-  policy_id: "PC-PAYDOWN-1.0"
+  policy_id: PC-PAYDOWN-1.0
   attribution_required: true
   free_for_natural_persons: true
   perpetual_fees_prohibited: true
-  author_attribution: "Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0)"
-maturity_tier: "M0"
+  author_attribution: Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0)
+maturity_tier: M1
 provenance:
-  was_derived_from: "urn:sha256:2cd768af2163a38bbc6a17615e7701c96ff2bc95b50bc2ba75c7ea11afbc8b22"
-  pre_upgrade_sha256: "2cd768af2163a38bbc6a17615e7701c96ff2bc95b50bc2ba75c7ea11afbc8b22"
+  was_derived_from: urn:sha256:2cd768af2163a38bbc6a17615e7701c96ff2bc95b50bc2ba75c7ea11afbc8b22
+  pre_upgrade_sha256: 2cd768af2163a38bbc6a17615e7701c96ff2bc95b50bc2ba75c7ea11afbc8b22
+human_review_status: PENDING_HUMAN_REVIEW
+art_approval: PENDING_HUMAN_REVIEW
+spatial_boundaries:
+  aabb_min_m:
+  - -0.4145
+  - 0.0
+  - -0.345
+  aabb_max_m:
+  - 0.4145
+  - 1.86
+  - 0.345
+  coordinate_frame: right_handed_y_up_meters

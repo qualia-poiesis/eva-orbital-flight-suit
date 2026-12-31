@@ -1,7 +1,7 @@
 {
   "schema_version": "yaml-ld-q42/v2",
   "asset_schema": "hmc-asset-schema/v2",
-  "@id": "https://qualia.poiesis.org/entities/eva-orbital-flight-suit",
+  "@id": "https://ns.civics.au/entities/eva-orbital-flight-suit",
   "slug": "eva-orbital-flight-suit",
   "title": "Articulated Orbital EVA Pressure Garment & Life-Support Suit",
   "source_repo": "poiesis",
