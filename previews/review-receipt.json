@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 66816,
-    "path": "\\\\?\\C:\\github\\poiesis\\eva-orbital-flight-suit\\dist\\eva-orbital-flight-suit.10d",
+    "path": "eva-orbital-flight-suit/dist/eva-orbital-flight-suit.10d",
     "sha256": "1d903a3257be117ec6456d65a6172015468e6aa158422869731de18feb4c8206"
   },
   "textures": {
     "asset_key": "outputs/eva-orbital-flight-suit.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\poiesis\\eva-orbital-flight-suit\\dist\\eva-orbital-flight-suit.hmc",
+    "hmc_path": "eva-orbital-flight-suit/dist/eva-orbital-flight-suit.hmc",
     "hmc_sha256": "9a5d133a05b615946a685eba418efcbbcafc506b93fc58aa2549029ca7d685bc",
     "requested": 0,
     "resident": 0
